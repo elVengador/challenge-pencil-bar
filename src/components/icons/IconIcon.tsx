@@ -1,5 +1,3 @@
-import React from "react";
-
 export const IconIcon = () => {
   return (
     <svg

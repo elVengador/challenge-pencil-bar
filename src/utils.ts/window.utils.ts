@@ -1,0 +1,1 @@
+export const navigateToURl = (url: string) => window.location.href = url

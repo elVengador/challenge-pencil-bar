@@ -15,6 +15,7 @@ export default {
       }
     },
   },
+  screens: { 'md': '767px', },
   plugins: [],
 }
 
